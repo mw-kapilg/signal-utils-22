@@ -11,3 +11,11 @@ Run the tests locally from the repository root:
 addpath("src")
 results = runtests("tests")
 ```
+
+## Calibration
+
+Each machine stores its sensor calibration offset once, for example:
+
+```matlab
+setpref("signalutils", "calibrationOffset", 0.5)
+```
